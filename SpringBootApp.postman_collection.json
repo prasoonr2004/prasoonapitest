@@ -1,0 +1,19 @@
+{
+	"info": {
+		"_postman_id": "927f7e76-add1-4fbe-977e-14ce3affed62",
+		"name": "SpringBootApp",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "48665647",
+		"_collection_link": "https://prasoonr2004-430310.postman.co/workspace/Prasoon-Rahangdale's-Workspace~549a470c-355a-4c7c-8bea-6c6bce3bac93/collection/48665647-927f7e76-add1-4fbe-977e-14ce3affed62?action=share&source=collection_link&creator=48665647"
+	},
+	"item": [
+		{
+			"name": "New Request",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		}
+	]
+}
